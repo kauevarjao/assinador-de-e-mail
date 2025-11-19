@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Criador de Assinatura</title>
+    <link rel="stylesheet" href="style.css"> <!--Importa arquivo css-->
+    <link rel="icon" href="Apetece_App-Icon.ico" type="image/x-icon">
+</head>
+<body>
+    <div class="container"> <!--Container principal para agrupar conteudo e estilo-->
+        <h2>Criação de Assinatura</h2>
+
+        <input type="text" id="nome" placeholder="Nome Completo"> <!--Campo de texto para o nome, placeholder mostra o texto na guia-->
+        <input type="text" id="funcao" placeholder="Função ou Departamento">
+
+        <div class="row"> <!--Bloco em linha elizado no css para agrupar telefone e checkbox-->
+            <input type="text" id="telefone" placeholder="Telefone">
+            <label><input type="checkbox" id="incluirTel"> Incluir?</label> <!--Checkbox que indica se deve incluir o telefone na assinatura; label torna clicavel o texto-->
+        </div>
+
+        <div class="row">
+            <input type="text" id="celular" placeholder="Celular">
+            <label><input type="checkbox" id="incluirCel"> Incluir?</label>
+        </div>
+
+        <button id="btnCriar">Criar</button> <!--Botão que ao ser clicado, gera a assinatura-->
+        <button id="btnBaixar">Baixar HTML</button>
+
+        <div id="resultado" class="output"></div> <!--Área onde a assinatura gerada será exibida-->
+    </div>
+
+    <script src="scripts.js"></script> <!--incluir o arquivo js-->
+</body>
+</html>
