@@ -1,2 +1,5 @@
 # assinador-de-e-mail
-Projeto que automatiza a geração de assinaturas de e-mail, eliminando processos manuais e aumentando a eficiência
+Aplicação web desenvolvida em JavaScript que gera assinaturas de e-mail automaticamente a partir dos dados do colaborador, padronizando e acelerando o processo.
+•	Utilizado internamente na empresa
+•	Envolveu levantamento de requisitos, desenvolvimento, integração com usuário e validação
+
